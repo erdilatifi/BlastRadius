@@ -197,15 +197,15 @@ flowchart LR
 Written by the nightly workflow from the [run ledger](data/runs.jsonl).
 
 <!-- scorecard:start -->
-672 chaos runs: 586 scored, 11 invalid, 75 failed. Last run 2026-12-28 10:28 UTC.
+687 chaos runs: 601 scored, 11 invalid, 75 failed. Last run 2026-12-29 10:02 UTC.
 
 | Experiment | Runs | Runs with impacted bystanders | Most impacted | Detect (median) | Recover (median) |
 |---|---|---|---|---|---|
-| `cpu-stress` | 141 | 0 | 0 | 5 s | 40 s |
-| `error-burst` | 132 | 2 | 1 | 135 s | 55 s |
-| `memory-stress` | 132 | 0 | 0 | 5 s | 5 s |
-| `network-delay` | 132 | 0 | 0 | 5 s | 55 s |
-| `pod-kill` | 135 | 0 | 0 | 50 s | 5 s |
+| `cpu-stress` | 144 | 0 | 0 | 5 s | 40 s |
+| `error-burst` | 135 | 2 | 1 | 135 s | 55 s |
+| `memory-stress` | 135 | 0 | 0 | 5 s | 5 s |
+| `network-delay` | 135 | 0 | 0 | 5 s | 55 s |
+| `pod-kill` | 138 | 0 | 0 | 50 s | 5 s |
 <!-- scorecard:end -->
 
 ## Game days
